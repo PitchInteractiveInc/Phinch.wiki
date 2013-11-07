@@ -1,1 +1,5 @@
-Welcome to the pinch wiki!
+Documentation 
+* The biom file format
+* The pinch file format 
+
+License
