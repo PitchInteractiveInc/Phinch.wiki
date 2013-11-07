@@ -1,5 +1,7 @@
-## Documentation 
+### Format
 * The biom file format
 * The pinch file format 
 
-## License 
+### Usage 
+
+### License 
