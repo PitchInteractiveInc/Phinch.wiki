@@ -1,8 +1,8 @@
 ### Format
 * The biom file format
-* * Date: 
-* * Unit: 
-* * Null:
+Date: 
+Unit: 
+Null:
 
 ### Usage 
 
