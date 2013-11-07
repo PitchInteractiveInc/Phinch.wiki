@@ -1,6 +1,5 @@
 ### Format
-* The biom file format<br>
-Documentation: [BIOM](http://biom-format.org/documentation/index.html) 
+* [The biom file format](http://biom-format.org/documentation/index.html) <br>
 
 ### Usage 
 
