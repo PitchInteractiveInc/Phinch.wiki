@@ -6,7 +6,6 @@ Phinch is optimized for use in the Chrome browser. It currently supports downstr
 
 * [[Examples Gallery|Gallery]]
 * [[Tutorials and Talks|Tutorials]]
-* [[API Reference]]
 * [Release Notes]()
 * [Phinch Google Group](http://groups.google.com/group/phinch)
 
