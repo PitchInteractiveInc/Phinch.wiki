@@ -1,4 +1,5 @@
 ### Format
+
 * File: [The biom file format](http://biom-format.org/documentation/index.html) <br>
 The BIOM file format (canonically pronounced biome) is designed to be a general-use format for representing biological sample by observation contingency tables. BIOM is a recognized standard for the Earth Microbiome Project and is a Genomics Standards Consortium candidate project.<br>
 
@@ -11,3 +12,25 @@ In order to be properly detected, all date/time metadata must be standardized ac
 * Unit:  Space between value and unit, e.g. 2421 m, instead of 2421 or 2421m<br>
 
 * Null:  Enter 'no_data' if empty<br>
+
+### Parser
+
+* Numeric Range <br>
+
+* Groupable Attributes <br>
+
+* Descriptive Attributes <br>
+
+### Visualization
+
+* Taxonomy Bar Chart 
+
+* Bubble Chart 
+
+* Sankey Diagram 
+
+* Donut Partition
+
+* Attributes Column Chart 
+
+* Bubble Chart by OTU
