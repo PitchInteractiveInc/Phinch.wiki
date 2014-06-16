@@ -4,16 +4,18 @@ Phinch is an open-source framework for visualizing biological data, funded by a 
 
 Phinch is optimized for use in the Chrome browser. It currently supports downstream analyses of .biom files (Biological Observation Matrix, a JSON-formatted file type typically used to represent marker gene OTUs or metagenomic data). All sample metadata and taxonomy/ontology information MUST be embedded in the .biom file before being uploaded.
 
-### [[Quick Start Guide - click here|Quick Start]]
+### Using Phinch
+
+* [[Quick Start Guide - preparing data|Quick Start]]
+* [[Visualization Examples Gallery|Gallery]]
+* [[Tutorials|Tutorials]]
 
 ### Resources 
 
-* [[Examples Gallery|Gallery]]
-* [[Tutorials|Tutorials]]
 * [[Talks|Talks]]
 * [[People|People]]
 * [Release Notes]()
-* [Phinch Google Group](http://groups.google.com/group/phinch)
+* [Phinch Google Group](http://groups.google.com/group/phinch) - post here to request software support, ask questions, report bugs and errors, etc.
 
 ## Cite Phinch
 
