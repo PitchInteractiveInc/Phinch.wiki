@@ -2,6 +2,8 @@ Phinch currently supports downstream analyses of BIOM files, [Biological Observa
 
 To prepare your files for visualization, follow these steps:
 
+---
+
 ### Step 1: Prepare a QIIME-style mapping file for sample metadata
 
 Sample metadata is defined as any descriptive information about your biological samples or the environment where they were collected; you should include any type of metadata that may be useful for interpreting and analyzing patterns in your data. Some common types of sample metadata include geographic coordinates (latitude/longitude), collection date, state/country, sampling matrix (water, air, soil, sediment), etc. Mapping files can contain as much or as little sample metadata as is useful or necessary. For example, sample metadata for a human microbiome study might also include information about patient gender, body site where samples were collected, or patient age. Mapping files should be prepared according to these QIIME guidelines: http://qiime.org/documentation/file_formats.html
@@ -25,6 +27,8 @@ In order to be properly detected, all date/time metadata must be standardized ac
 This date format lists the year, month, and day, followed by a 24hr timestamp with a UTC offset (Z). Inclusion of timestamp and UTC offset are both optional; metadata columns can include date only. For example, metadata for a sample collected at 2:30pm EST on May 4, 2007 would be entered as: 2007-04-05T14:30:00-05:00
 
 Similarly, any geographic coordinates or GPS data must be entered as [decimal degrees](http://en.wikipedia.org/wiki/Decimal_degrees) (the format used by GoogleMaps, e.g. -90.017926). We recommend using separate columns labeled “Latitude” and “Longitude” in your original sample metadata mapping file, to ensure that GPS metadata is correctly detected. <br>
+
+---
 
 ### Step 2: Prepare biological matrix data as a .biom file 
 
@@ -50,11 +54,13 @@ In QIIME version 1.7 or below, you can add metadata with the following command:
 
     add_metadata.py -i otu_table_mc2_w_tax.biom -o otu_table_mc2_w_tax_and_metadata.biom -m sample_metadata_mapping_file.txt
 
-Where your input file (-i) is your .biom file from the previous step, and your mapping file (-m) is the tab-delimited mapping file that you prepared in Step 1 ([formatted according to QIIME instructions]( http://qiime.org/documentation/file_formats.html)). <br>
+Where your input file (-i) is your .biom file from the previous step, and your mapping file (-m) is the tab-delimited mapping file that you prepared in Step 1 ([formatted according to QIIME instructions]( http://qiime.org/documentation/file_formats.html)).
 
+---
 ### Step 3: Upload .biom file with embedded observation/sample data to [http://phinch.org](http://phinch.org)
 
 For best results, we recommend using Phinch in the [Google Chrome browser](https://www.google.com/intl/en-US/chrome/browser/).
+
 ---
 
 ### <a name="conversion"></a>File Conversion Instructions
