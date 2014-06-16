@@ -10,6 +10,12 @@ Phinch is optimized for use in the Chrome browser. It currently supports downstr
 * [Release Notes]()
 * [Phinch Google Group](http://groups.google.com/group/phinch)
 
+## Cite Phinch
+
+Our manuscript is currently in preparation. In the meantime, please cite Phinch as follows:
+
+Bik, H.M., Bu, S., Grubbs, W. (manuscript in preparation) Phinch: An interactive, exploratory data visualization framework for environmental sequence data https://github.com/shujianbu/Phinch
+
 ## Browser Support
 
 Phinch supports so-called “modern” browsers, which generally means everything _except_ IE8 and below. D3 is tested against Firefox, Chrome (Chromium), Safari (WebKit), and Opera. Parts of Phinch may work in older browsers. You'll need a modern browser to use [SVG](http://www.w3.org/TR/SVG/) and [CSS3 Transitions](http://www.w3.org/TR/css3-transitions/).
