@@ -4,7 +4,7 @@ Phinch currently supports downstream analyses of .biom files (http://biom-format
 
 To prepare your files for visualization, follow these steps:
 
-##### Step 1: Prepare a QIIME-style mapping file for sample metadata
+#### Step 1: Prepare a QIIME-style mapping file for sample metadata
 
 Sample metadata is defined as...
 
