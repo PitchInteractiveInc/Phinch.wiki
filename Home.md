@@ -6,8 +6,8 @@ Phinch is optimized for use in the Chrome browser. It currently supports downstr
 
 ### Using Phinch
 
-* [[Quick Start Guide - preparing data|Quick Start]]
-* [[Visualization Gallery - example screenshots|Visualization Gallery]]
+* [[Quick Start Guide|Quick Start]] - how to prepare your data
+* [[Visualization Gallery|Visualization Gallery]] - example screenshots
 * [[Tutorials|Tutorials]]
 
 ### Resources 
