@@ -10,7 +10,7 @@ To label your samples in Phinch and export graphics with human-readable IDs, inc
 
 An example sample mapping file might look like this:
 
-#SampleID | BarcodeSequence | LinkerPrimerSequence | CollectionDate | Material | phinchID | Description
+SampleID | BarcodeSequence | LinkerPrimerSequence | CollectionDate | Material | phinchID | Description
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | -------------
 0.SandCoralPond1.1  | ACTGAAGT | TATGGTAATTGTGTGCCAGCMGCCGCGGTAA | 2012-11-30T11:00:00 | Sand | CP.Day0.Sand | aquarium
 0.WaterCoralPond1.1  | ACTGGGG | TATGGTAATTGTGTGCCAGCMGCCGCGGTAA | 2012-11-30T11:00:00 | Water | CP.Day0.Water | aquarium
