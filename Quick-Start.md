@@ -1,4 +1,4 @@
-Phinch currently supports downstream analyses of .biom files (http://biom-format.org/): Biological Observation Matrix format, a JSON file type used to represent diverse types of genomic data. The most typical user applications are environmental rRNA amplicons or shotgun metagenomic data, although any type of sample/observation data can be represented as .biom files (RNA-seq, gene variants, morphological character matrices, etc.). [See below for file conversion instructions.](#conversion)
+Phinch currently supports downstream analyses of BIOM files, [Biological Observation Matrix format](http://biom-format.org), a JSON file type (.biom) used to represent diverse types of genomic data. The most typical user applications are environmental rRNA amplicons or shotgun metagenomic data, although any type of sample/observation data can be represented as .biom files (RNA-seq, gene variants, morphological character matrices, etc.). [See below for file conversion instructions.](#conversion)
 
 To prepare your files for visualization, follow these steps:
 
