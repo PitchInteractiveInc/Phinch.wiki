@@ -2,7 +2,7 @@ Phinch currently supports downstream analyses of BIOM files, [Biological Observa
 
 To prepare your files for visualization, follow these steps:
 
-#### Step 1: Prepare a QIIME-style mapping file for sample metadata
+### Step 1: Prepare a QIIME-style mapping file for sample metadata
 
 Sample metadata is defined as any descriptive information about your biological samples or the environment where they were collected; you should include any type of metadata that may be useful for interpreting and analyzing patterns in your data. Some common types of sample metadata include geographic coordinates (latitude/longitude), collection date, state/country, sampling matrix (water, air, soil, sediment), etc. Mapping files can contain as much or as little sample metadata as is useful or necessary. For example, sample metadata for a human microbiome study might also include information about patient gender, body site where samples were collected, or patient age. Mapping files should be prepared according to these QIIME guidelines: http://qiime.org/documentation/file_formats.html
 
@@ -26,7 +26,7 @@ This date format lists the year, month, and day, followed by a 24hr timestamp wi
 
 Similarly, any geographic coordinates or GPS data must be entered as [decimal degrees](http://en.wikipedia.org/wiki/Decimal_degrees) (the format used by GoogleMaps, e.g. -90.017926). We recommend using separate columns labeled “Latitude” and “Longitude” in your original sample metadata mapping file, to ensure that GPS metadata is correctly detected.
 
-#### Step 2: Prepare biological matrix data as a .biom file 
+### Step 2: Prepare biological matrix data as a .biom file 
 
 BIOM files are now the default output for rRNA amplicon workflows ([OTU picking](http://qiime.org/tutorials/otu_picking.html)) and [analysis of shotgun metagnome data](http://qiime.org/tutorials/otu_picking.html) in the [QIIME software package](http://qiime.org). Users wanting to visualize other data types should [follow these file conversion instructions](#conversion)
 
@@ -50,16 +50,12 @@ In QIIME version 1.7 or below, you can add metadata with the following command:
 
     add_metadata.py -i otu_table_mc2_w_tax.biom -o otu_table_mc2_w_tax_and_metadata.biom -m sample_metadata_mapping_file.txt
 
-Where your input file (-i) is your .biom file from the previous step, and your mapping file (-m) is a tab-delimited file containing sample metadata formatted according to QIIME instructions: http://qiime.org/documentation/file_formats.html
+Where your input file (-i) is your .biom file from the previous step, and your mapping file (-m) is the tab-delimited mapping file that you prepared in Step 1 ([formatted according to QIIME instructions]( http://qiime.org/documentation/file_formats.html)).
 
-#### Step 3: Upload .biom file with embedded observation/sample data to [http://phinch.org](http://phinch.org)
+### Step 3: Upload .biom file with embedded observation/sample data to [http://phinch.org](http://phinch.org)
 
 ---
 
 ### <a name="conversion"></a>File Conversion Instructions
 
-If you want to visualize biological data currently formatted as a tab-delimited text file (e.g. the style of OTU tables produced by older versions of QIIME, the style of OTU tables produced by older versions of QIIME, or any other type of genomic data that can be represented in matrix format, please refer to this documentation for conversion instructions: https://github.com/biom-format/biom-format/blob/df81277857a553e7e5c9679924e09861d8a5f61f/doc/documentation/biom_conversion.rst Phinch supports both "sparse" and "dense" BIOM formats (although sparse .biom files are highly recommended, since the file size is much smaller).
-	                                
-**Compatibility with older QIIME file formats:**
-
-If you want to visualize biological data currently formatted as a tab-delimited text file (e.g. the style of OTU tables produced by older versions of QIIME), please refer to this documentation for conversion instructions: https://github.com/biom-format/biom-format/blob/df81277857a553e7e5c9679924e09861d8a5f61f/doc/documentation/biom_conversion.rst
+If you want to visualize biological data currently formatted as a tab-delimited text file (e.g. the style of OTU tables produced by older versions of QIIME, or any other type of genomic/morphological data that can be represented in matrix format, [please refer to this documentation for conversion instructions](https://github.com/biom-format/biom-format/blob/df81277857a553e7e5c9679924e09861d8a5f61f/doc/documentation/biom_conversion.rst). Phinch supports both "sparse" and "dense" BIOM formats (although sparse .biom files are highly recommended, since the file size is much smaller).
