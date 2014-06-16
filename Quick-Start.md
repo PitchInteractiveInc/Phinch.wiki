@@ -4,9 +4,19 @@ To prepare your files for visualization, follow these steps:
 
 #### Step 1: Prepare a QIIME-style mapping file for sample metadata
 
-**All sample metadata and taxonomy/ontology information MUST be embedded in the .biom file before being uploaded into Phinch.**
- 
-Sample metadata is defined as...
+Sample metadata is defined as any descriptive information about your biological samples or the environment where they were collected; you should include any type of metadata that may be useful for interpreting and analyzing patterns in your data. Some common types of sample metadata include geographic coordinates (latitude/longitude), collection date, state/country, sampling matrix (water, air, soil, sediment), etc. Mapping files can contain as much or as little sample metadata as is useful or necessary. For example, sample metadata for a human microbiome study might also include information about patient gender, body site where samples were collected, or patient age. Mapping files should be prepared according to these QIIME guidelines: http://qiime.org/documentation/file_formats.html
+
+To label your samples in Phinch and export graphics with human-readable IDs, include a column in your metadata mapping file with the header labelled as phinchID (these entries can be the same or different as the first SampleID column). The phinchID values will be pulled through into the visualizations to populate graph axes. If this column is not included, an arbitrary numerical ID will be assigned to each sample.
+
+An example sample mapping file might look like this:
+
+#SampleID | BarcodeSequence | LinkerPrimerSequence | CollectionDate | Material | phinchID | Description
+------------- | ------------- | ------------- | ------------- | ------------- | ------------- | -------------
+0.SandCoralPond1.1  | ACTGAAGT | TATGGTAATTGTGTGCCAGCMGCCGCGGTAA | 2012-11-30T11:00:00 | Sand | CP.Day0.Sand | aquarium
+0.WaterCoralPond1.1  | ACTGGGG | TATGGTAATTGTGTGCCAGCMGCCGCGGTAA | 2012-11-30T11:00:00 | Water | CP.Day0.Water | aquarium
+0.WipesCoralPond1.1  | ACTGAAAA | TATGGTAATTGTGTGCCAGCMGCCGCGGTAA | 2012-11-30T11:00:00 | Wipes | CP.Day0.Wipes | aquarium
+
+**Some notes on metadata formatting:**
 
 In order to be properly detected, all date/time metadata must be standardized according to MIxS standardized format (more information at the Genomic Standards Consortium wiki: http://wiki.gensc.org/index.php?title=MIxS ), and entered into one column in your original sample metadata mapping file, as follows:
 
@@ -14,9 +24,7 @@ In order to be properly detected, all date/time metadata must be standardized ac
 
 This date format lists the year, month, and day, followed by a 24hr timestamp with a UTC offset (Z). Inclusion of timestamp and UTC offset are both optional; metadata columns can include date only. For example, metadata for a sample collected at 2:30pm EST on May 4, 2007 would be entered as: 2007-04-05T14:30:00-05:00
 
-Similarly, any geographic coordinates or GPS data must be entered as <a href="http://en.wikipedia.org/wiki/Decimal_degrees" target="_blank"></a>decimal degrees (the format used by GoogleMaps, e.g. -90.017926).  We recommend using separate columns labeled “Latitude” and “Longitude” in your original sample metadata mapping file, to ensure that GPS metadata is correctly detected.
-
-To label your samples in Phinch and export graphics with human-readable IDs, include a column in your metadata mapping file with the header labelled as **phinchID** (these entries can be the same or different as the first SampleID column). The phinchID values will be pulled through into the visualizations to populate graph axes. If this column is not included, an arbitrary numerical ID will be assigned to each sample.
+Similarly, any geographic coordinates or GPS data must be entered as <a href="http://en.wikipedia.org/wiki/Decimal_degrees" target="_blank"></a>decimal degrees (the format used by GoogleMaps, e.g. -90.017926). We recommend using separate columns labeled “Latitude” and “Longitude” in your original sample metadata mapping file, to ensure that GPS metadata is correctly detected.
 
 #### Step 2: Prepare biological data as .biom file 
 
@@ -29,6 +37,8 @@ In QIIME (version 1.7 or later), users can prepare a .biom file for visualizatio
 Where your input file (-i) is your OTU Map (defining clusters of raw sequences reads), and taxonomy file (-t) contains the taxonomy or gene ontology strings that correspond to each OTU.
 
 **Second, add your sample metadata to your .biom file.**
+
+**All sample metadata and taxonomy/ontology information MUST be embedded in the .biom file before being uploaded into Phinch.**
 
 In QIIME version 1.8 this can be done using the following command:
 
