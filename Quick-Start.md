@@ -28,7 +28,7 @@ Similarly, any geographic coordinates or GPS data must be entered as [decimal de
 
 #### Step 2: Prepare biological matrix data as a .biom file 
 
-BIOM files are now the default output for rRNA amplicon workflows ([OTU picking](http://qiime.org/tutorials/otu_picking.html)) and [analysis of shotgun metagnome data](http://qiime.org/tutorials/otu_picking.html) in the [QIIME software package](http://qiime.org).
+BIOM files are now the default output for rRNA amplicon workflows ([OTU picking](http://qiime.org/tutorials/otu_picking.html)) and [analysis of shotgun metagnome data](http://qiime.org/tutorials/otu_picking.html) in the [QIIME software package](http://qiime.org). Users wanting to visualize other data types should [follow these file conversion instructions](#conversion)
 
 In QIIME (version 1.7 or later), users can prepare a .biom file for visualization by executing the following commands.
 
