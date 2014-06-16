@@ -1,1 +1,43 @@
-TD
+Phinch currently supports downstream analyses of .biom files (http://biom-format.org/): Biological Observation Matrix, a JSON-formatted file type typically used to represent marker gene OTUs or metagenomic data). **All sample metadata and taxonomy/ontology information MUST be embedded in the .biom file before being uploaded into Phinch.**
+
+To prepare your files for visualization, follow these steps:
+
+## Step 1: Prepare a QIIME-style mapping file for sample metadata
+
+In order to be properly detected, all date/time metadata must be standardized according to MIxS standardized format (more information at the Genomic Standards Consortium wiki: http://wiki.gensc.org/index.php?title=MIxS ), and entered into one column in your original sample metadata mapping file, as follows:
+
+**[YYYY]-[MM]-[DD]T[hh]:[mm]:[ss]-[Z]**
+
+This date format lists the year, month, and day, followed by a 24hr timestamp with a UTC offset (Z). Inclusion of timestamp and UTC offset are both optional; metadata columns can include date only. For example, metadata for a sample collected at 2:30pm EST on May 4, 2007 would be entered as: 2007-04-05T14:30:00-05:00
+
+Similarly, any geographic coordinates or GPS data must be entered as <a href="http://en.wikipedia.org/wiki/Decimal_degrees" target="_blank"></a>decimal degrees (the format used by GoogleMaps, e.g. -90.017926).  We recommend using separate columns labeled “Latitude” and “Longitude” in your original sample metadata mapping file, to ensure that GPS metadata is correctly detected.
+
+To label your samples in Phinch and export graphics with human-readable IDs, include a column in your metadata mapping file with the header labelled as **phinchID** (these entries can be the same or different as the first SampleID column). The phinchID values will be pulled through into the visualizations to populate graph axes. If this column is not included, an arbitrary numerical ID will be assigned to each sample.
+
+## Step 2: Prepare biological data as .biom file 
+
+In QIIME (version 1.7 or later), users can prepare the .biom file by executing the following commands:
+
+First, construct an OTU table:
+
+*make_otu_table.py -i final_otu_map_mc2.txt -o otu_table_mc2_w_tax.biom -t rep_set_tax_assignments.txt*
+
+Where your input file (-i) is your OTU Map (defining clusters of raw sequences reads), and taxonomy file (-t) contains the taxonomy or gene ontology strings that correspond to each OTU.
+
+Second, add your sample metadata to your .biom file. In QIIME version 1.8 this can be done using the following command:
+
+*biom add-metadata -i otu_table_mc2_w_tax.biom -o otu_table_mc2_w_tax_and_metadata.biom -m sample_metadata_mapping_file.txt*
+
+In QIIME version 1.7 or below, you can add metadata with the following command:
+
+*add_metadata.py -i otu_table_mc2_w_tax.biom -o otu_table_mc2_w_tax_and_metadata.biom -m sample_metadata_mapping_file.txt*
+
+Where your input file (-i) is your .biom file from the previous step, and your mapping file (-m) is a tab-delimited file containing sample metadata formatted according to QIIME instructions: http://qiime.org/documentation/file_formats.html
+
+## Step 3: Upload .biom file with embedded observation/sample data to [http://phinch.org](http://phinch.org)
+
+If you want to visualize biological data currently formatted as a tab-delimited text file (e.g. the style of OTU tables produced by older versions of QIIME, the style of OTU tables produced by older versions of QIIME, or any other type of genomic data that can be represented in matrix format, please refer to this documentation for conversion instructions: https://github.com/biom-format/biom-format/blob/df81277857a553e7e5c9679924e09861d8a5f61f/doc/documentation/biom_conversion.rst Phinch supports both "sparse" and "dense" BIOM formats (although **sparse .biom files are highly recommended, since the file size is much smaller**).
+	                                
+**Compatibility with older QIIME file formats:**
+
+f you want to visualize biological data currently formatted as a tab-delimited text file (e.g. the style of OTU tables produced by older versions of QIIME), please refer to this documentation for conversion instructions: https://github.com/biom-format/biom-format/blob/df81277857a553e7e5c9679924e09861d8a5f61f/doc/documentation/biom_conversion.rst
