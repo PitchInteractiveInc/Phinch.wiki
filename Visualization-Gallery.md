@@ -87,7 +87,8 @@ The Donut Partition summarizes community composition (taxonomy or gene ontologie
 
 ***
 
+### <a name="attributescc"></a>Attributes Column Chart
+
 The Attributes Column Chart summarizes community composition (taxonomy or gene ontologies) for numerical categories of sample metadata. For example, pH readings, temperature or biogeochemical readings such as nitrite, ammonium, or salinity. The "sample distributions" box lists the samples that are grouped under the numerical values represented by each bar.
 
-### <a name="attributescc"></a>Attributes Column Chart
 ![Attributes](https://raw.githubusercontent.com/shujianbu/Phinch/master/wiki/attributes_chart.png)
