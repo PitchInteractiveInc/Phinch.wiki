@@ -5,12 +5,14 @@ Here you can upload your .biom file ([prepared according to these instructions](
 
 ![Homepage](https://raw.githubusercontent.com/shujianbu/Phinch/master/wiki/homepage.png)
 
+### Parser Window
 
 After clicking "**Load File**" (or importing our test data by clicking "**Load a test file**"), you'll be taken to the parser window. The parser will automatically detect your sample names (including phinchID names for populating graph axes) and all accompanying sample/environmental metadata embedded in the BIOM file. Clicking on the column headers (Phinch Name, BIOM Sample ID, Sample Name, Sequence Reads) will allow you to sort columns in ascending or descending order. The left column can be used to filter out samples according to specific metadata criteria (e.g. selecting a specific numerical range of temperatures, or only including samples collected from "Sediment"). The right-hand list of samples will be updated in real time as you modify the selection of metadata parameters; only those that fit the selected criteria will be displayed.
 
 
 ![Parser](https://raw.githubusercontent.com/shujianbu/Phinch/master/wiki/parser.png)
 
+### Visualization Gallery
 
 Click "**Proceed to Gallery**" to be taken to the visualization options.
 
