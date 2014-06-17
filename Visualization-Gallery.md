@@ -1,4 +1,4 @@
-The first screen you'll see is the Phinch homepage - [http://phinch.org](http://phinch.org)
+###Phinch homepage - [http://phinch.org](http://phinch.org)
 
 Here you can upload your .biom file ([prepared according to these instructions](https://github.com/shujianbu/Phinch/wiki/Quick-Start))
 
