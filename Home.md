@@ -9,6 +9,7 @@ Phinch is optimized for use in the Chrome browser. It currently supports downstr
 * [[Quick Start Guide|Quick Start]] - how to prepare your data
 * [[Visualization Gallery|Visualization Gallery]] - example screenshots
 * [[Tutorials|Tutorials]]
+* [[Format|Format]] - Guide for formatting your sample metadata before embedding it in the .biom file
 
 ### Resources 
 
