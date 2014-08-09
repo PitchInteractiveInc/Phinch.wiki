@@ -9,4 +9,4 @@ In order to be properly detected, all date/time metadata must be standardized ac
 
 * Unit:  Space between value and unit, e.g. 2421 m, instead of 2421 or 2421m<br>
 
-* Null:  Enter 'no_data' if empty<br>
+* For columns of numerical metadata values:  Enter **'no_data'** if there is no measurement available for a given sample (for example, columns listing temperature, pH, or other chemical measurements where a given value was not recorded for some samples). We do not recommend leaving a blank space, since this may lead to improper importing and formatting of metadata values. <br>
