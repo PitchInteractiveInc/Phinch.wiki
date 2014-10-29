@@ -20,9 +20,9 @@ Phinch is optimized for use in the Chrome browser. It currently supports downstr
 
 ## Cite Phinch
 
-Our manuscript is currently in preparation. In the meantime, please cite Phinch as follows:
+Our draft manuscript is currently available as a preprint on bioRxiv. Please cite Phinch as follows:
 
-Bik, H.M., Bu, S., Grubbs, W. (manuscript in preparation) Phinch: An interactive, exploratory data visualization framework for environmental sequence data https://github.com/shujianbu/Phinch
+Bik, H.M. and Pitch Interactive (2014) Phinch: An interactive, exploratory data visualization framework for –Omic datasets, bioRxiv, doi: http://dx.doi.org/10.1101/009944
 
 ## Browser Support
 
