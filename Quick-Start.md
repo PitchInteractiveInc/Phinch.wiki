@@ -6,9 +6,9 @@ For users having trouble with QIIME 1.9 file conversion, please troubleshoot acc
 
 If your BIOM 1.0 file is correctly formatted and still not working, then can you try the suggestions in this thread (converting back to classic OTU table and then back to BIOM with metadata re-added): https://groups.google.com/forum/#!topic/phinch/rsIk8DCQ0VM
 
-To prepare your files for visualization, follow these steps:
-
 ---
+
+To prepare your files for visualization, follow these steps:
 
 ### Step 1: Prepare a QIIME-style mapping file for sample metadata
 
