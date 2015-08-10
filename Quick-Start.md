@@ -48,7 +48,7 @@ Where your input file (-i) is your OTU Map (defining clusters of raw sequences r
 
 **All sample metadata and taxonomy/ontology information MUST be embedded in the .biom file before being uploaded into Phinch.**
 
-In QIIME version 1.8 this can be done using the following command:
+In QIIME version 1.8 and above this can be done using the following command:
 
     biom add-metadata -i otu_table_mc2_w_tax.biom -o otu_table_mc2_w_tax_and_metadata.biom -m sample_metadata_mapping_file.txt
 
